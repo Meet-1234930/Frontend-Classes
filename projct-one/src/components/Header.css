@@ -1,0 +1,19 @@
+/* /* .navclass{
+    background-color: rgb(255, 196, 0);
+    padding:120px;
+    /* display:flex; */
+    /*gap:20px;
+/* } */
+
+/*#Welcome{
+    color:white;
+    font-size:50px;
+    text-align:center;
+}
+#navBar{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    color:wheat;
+}  

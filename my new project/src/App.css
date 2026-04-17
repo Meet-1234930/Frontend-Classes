@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  background-color: #1e1e1e; /* optional dark background */
+  color: white;
+  font-family: Arial, sans-serif;
+}
